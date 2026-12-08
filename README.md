@@ -25,4 +25,4 @@ I want to design machines and structures that move under load, building and rigo
 Python, NumPy, SciPy, Matplotlib, MATLAB, Git.
 
 ### Languages
-English (native) · Spanish (DLPT 3/3/2) · Japanese (JLPT N4 scheduled Dec 2026)
+English (native) · Spanish (DLPT 3/3/2) · Japanese (JLPT N4 Taken Dec 2026)
